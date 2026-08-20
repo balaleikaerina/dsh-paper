@@ -99,4 +99,3 @@ OK: saw mcp__paper__get_basic_info and mcp__paper__greet via wrapper
 
   Der Wrapper packt diese Defaults nur zusammen, damit Caller nur die Teile
   angeben müssen, die sie ändern.
-# dsh-paper

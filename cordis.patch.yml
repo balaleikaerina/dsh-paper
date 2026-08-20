@@ -1,0 +1,13 @@
+# Unofficial Paper port for DSH: mounts the generic mcp-client bridge pointed
+# at the Paper Desktop MCP endpoint, exposing tools as `mcp__paper__*`.
+# Requires Paper Desktop to be running (it owns the /mcp server).
+#
+# Usage: pass this overlay to dsh, or merge these rows into your user patch
+# layer ($DSH_HOME/profiles/<name>/cordis.patch.yml). Every field is
+# overridable; the wrapper defaults to the Paper endpoint.
+- insert:
+    - id: dsh-paper
+      name: ./dsh-paper.mjs
+      config:
+        serverName: paper
+        url: http://127.0.0.1:29979/mcp
